@@ -118,14 +118,14 @@ opencode run [--model M] [--agent A] [--continue] [--auto] "<question>"
 ```
 
 It streams opencode's answer to stdout, keeps metadata on stderr (so piping
-stays clean), and draws a tiny heartbeat while it waits. No hidden state, no
-extra network calls, no daemon - just a quick terminal friend.
+stays clean). No hidden state, no extra network calls, no daemon - just a quick terminal friend.
 
 On a terminal, answers are rendered softly as they arrive: headings, bullets,
 quotes, inline `code` and **bold** get a little love, and fenced code blocks
 grow a gentle frame while the code itself stays byte-for-byte copyable. When
 stdout is piped, the raw markdown passes through untouched.
 
+**Yours faithfully- 0xClumzZy**
 ## License
 
 MIT
