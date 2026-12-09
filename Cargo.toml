@@ -1,0 +1,16 @@
+[package]
+name = "hug"
+version = "0.1.0"
+edition = "2024"
+description = "A soft place for hard questions - a cozy terminal companion built on opencode"
+license = "MIT"
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+rustyline = "19.0.0"
+
+[profile.release]
+lto = "thin"
+strip = true
+codegen-units = 1
