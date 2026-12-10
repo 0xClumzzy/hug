@@ -18,7 +18,7 @@ agents and auth by default. No extra keys to juggle.
   ...
   ♡ opencode · 1.42s
 ```
-###Requirements 
+### Requirements 
 - `opencode`
 - `rust`
 
