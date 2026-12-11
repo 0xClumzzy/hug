@@ -8,16 +8,8 @@ right where you already are: your shell.
 
 It is built on [opencode](https://opencode.ai), so it inherits your models,
 agents and auth by default. No extra keys to juggle.
+![Uploading image.png…]()
 
-```
-  ♡ hug
-    a soft place for hard questions
-    :help for commands · ctrl-d to leave
-
-  ❯ why does my TCP handshake feel lonely?
-  ...
-  ♡ opencode · 1.42s
-```
 ### Requirements 
 - `opencode`
 - `rust`
