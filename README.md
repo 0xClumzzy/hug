@@ -8,7 +8,8 @@ right where you already are: your shell.
 
 It is built on [opencode](https://opencode.ai), so it inherits your models,
 agents and auth by default. No extra keys to juggle.
-![Uploading image.png…]()
+<img width="403" height="143" alt="image" src="https://github.com/user-attachments/assets/cf942e5d-ef7d-4816-b104-26f82e833620" />
+
 
 ### Requirements 
 - `opencode`
